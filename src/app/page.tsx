@@ -376,11 +376,11 @@ export default function Page() {
             <span className="zh-only">别再让 12% 平台抽成吞噬你的现金流</span>
           </h2>
           <p style={{ fontSize: 14, lineHeight: 1.65, opacity: 0.8, maxWidth: 780, marginBottom: 20 }}>
-            <span className="en-only">After 29 days testing 79 live x402 APIs, however, step 1 is owning checkout: 77 self-hosted kits ($59 vs $1,663) + 180k-word Reality Sovereignty OS ($29), 0% platform cut.</span>
-            <span className="zh-only">经过 29 天 180 轮实测 79 款在线工具，所以第 1 步是把收银台收归自有：79 个 MCP/x402 接口与 77 套自托管源码包（$59 对比 $1,663）加《现实主权》数字版（¥99 / $29），利润 100% 归你。</span>
+            <span className="en-only">After 30 days testing 83 live tools across 180 runs, however, step 1 is owning checkout: we open-sourced all 83 MCP/x402 APIs and bundled 81 self-hosted kits ($59 vs $1,739, save $1,680) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.</span>
+            <span className="zh-only">经过 30 天 180 轮实测 83 款在线工具，但是闭源工具依然锁死利润，所以第 1 步是把收银台收归自有：我们打包交付 83 个 MCP/x402 接口、81 套自托管源码包（$59 对比 $1,739，立省 $1,680）与 18 万字《现实主权》数字版（¥99 / $29），利润 100% 归你。</span>
           </p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 12, marginBottom: 14 }}>
-            <a href="https://psyverse.fun/pay?src=north-rules-south" target="_blank" rel="noopener noreferrer" style={{ display: "block", padding: "14px 16px", border: "1px solid rgba(196,154,108,0.3)", borderRadius: 12, textDecoration: "none", color: "inherit" }}>
+            <a href="https://psyverse.fun/pay?src=north-rules-south&sku=master" target="_blank" rel="noopener noreferrer" style={{ display: "block", padding: "14px 16px", border: "1px solid rgba(196,154,108,0.3)", borderRadius: 12, textDecoration: "none", color: "inherit" }}>
               <div style={{ fontFamily: "ui-monospace, monospace", fontSize: 10, letterSpacing: "0.12em", textTransform: "uppercase", opacity: 0.65 }}>
                 <span className="en-only">FLAGSHIP TREATISE · $29 / ¥99</span>
                 <span className="zh-only">旗舰著作 · ¥99 / $29</span>
@@ -390,18 +390,22 @@ export default function Page() {
                 <span className="zh-only">《现实主权》五卷本数字自贩机 →</span>
               </div>
             </a>
-            <a href="https://sovereign-ai.psyverse.fun/?src=north-rules-south" target="_blank" rel="noopener noreferrer" style={{ display: "block", padding: "14px 16px", border: "1px solid rgba(196,154,108,0.3)", borderRadius: 12, textDecoration: "none", color: "inherit" }}>
+            <a href="https://psyverse.fun/pay?src=north-rules-south&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" style={{ display: "block", padding: "14px 16px", border: "1px solid rgba(196,154,108,0.3)", borderRadius: 12, textDecoration: "none", color: "inherit" }}>
               <div style={{ fontFamily: "ui-monospace, monospace", fontSize: 10, letterSpacing: "0.12em", textTransform: "uppercase", opacity: 0.65 }}>
-                <span className="en-only">PRODUCTION BUNDLE · $59 VS $1,663</span>
-                <span className="zh-only">生产源码合辑 · $59 对比 $1,663</span>
+                <span className="en-only">PRODUCTION BUNDLE · $59 VS $1,739 (SAVE $1,680)</span>
+                <span className="zh-only">生产源码合辑 · $59 对比 $1,739（省 $1,680）</span>
               </div>
               <div style={{ fontSize: 15, fontWeight: 600, marginTop: 4 }}>
-                <span className="en-only">Sovereign AI Hub (79 Tools · 77 Kits) →</span>
-                <span className="zh-only">Sovereign AI Hub（79 工具 · 77 源码包）→</span>
+                <span className="en-only">Sovereign AI Hub (83 Tools · 81 Kits) →</span>
+                <span className="zh-only">Sovereign AI Hub（83 工具 · 81 源码包）→</span>
               </div>
             </a>
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 18, fontFamily: "ui-monospace, monospace", fontSize: 12, opacity: 0.78 }}>
+            <a href="https://sovereign-ai.psyverse.fun/?src=north-rules-south" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 4 }}>
+              <span className="en-only">83 Live MCP/x402 Tools ↗</span>
+              <span className="zh-only">83 款在线 MCP/x402 工具 ↗</span>
+            </a>
             <a href="https://ai-for-money.psyverse.fun/?src=north-rules-south" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 4 }}>
               <span className="en-only">AI for Money Playbooks ↗</span>
               <span className="zh-only">AI 搞钱实战配方库 ↗</span>
